@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1a2d"/>
+      <stop offset="60%" stop-color="#1d3549"/>
+      <stop offset="100%" stop-color="#2e2230"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg4)"/>
+  <circle cx="300" cy="215" r="185" fill="url(#glow4)"/>
+  <!-- Warm scarf illustration -->
+  <path d="M210 210 Q300 250 390 210 Q405 245 360 270 Q300 295 240 270 Q195 245 210 210 Z" fill="#9b2335"/>
+  <path d="M238 262 L222 335 L268 335 L278 272 Z" fill="#7c1b2a"/>
+  <path d="M322 272 L332 335 L378 335 L362 262 Z" fill="#9b2335"/>
+  <!-- Stripes on scarf -->
+  <line x1="226" y1="316" x2="270" y2="316" stroke="#f5d982" stroke-width="6"/>
+  <line x1="330" y1="316" x2="374" y2="316" stroke="#f5d982" stroke-width="6"/>
+  <!-- Warm steaming mug -->
+  <rect x="262" y="150" width="76" height="72" rx="12" fill="#faf3e6"/>
+  <path d="M338 168 c18 0 18 32 0 32" fill="none" stroke="#faf3e6" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="300" cy="152" rx="34" ry="8" fill="#6b3e26"/>
+  <path d="M300 124 c-9-12 -21-3 -12 9 c5 7 12 12 12 12 s7-5 12-12 c9-12 -3-21 -12-9z" fill="#f5d982" opacity="0.85"/>
+  <!-- Snowflakes -->
+  <g fill="#faf3e6" opacity="0.75">
+    <circle cx="95" cy="90" r="3"/><circle cx="155" cy="150" r="4"/><circle cx="445" cy="115" r="3.5"/>
+    <circle cx="505" cy="185" r="3"/><circle cx="130" cy="260" r="2.5"/><circle cx="470" cy="275" r="3"/>
+  </g>
+  <text x="300" y="408" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Điều nhỏ bé #4 • Nhớ giữ ấm nhé</text>
+</svg>

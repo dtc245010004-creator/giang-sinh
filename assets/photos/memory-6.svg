@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140c1c"/>
+      <stop offset="55%" stop-color="#451425"/>
+      <stop offset="100%" stop-color="#0f2d24"/>
+    </linearGradient>
+    <radialGradient id="treeGlow" cx="50%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg6)"/>
+  <circle cx="300" cy="200" r="180" fill="url(#treeGlow)"/>
+  <!-- Christmas tree -->
+  <polygon points="300,85 215,210 385,210" fill="#174d3a"/>
+  <polygon points="300,155 190,295 410,295" fill="#0f382a"/>
+  <rect x="284" y="295" width="32" height="42" rx="4" fill="#5e3a24"/>
+  <!-- Star -->
+  <polygon points="300,52 308,72 330,72 312,84 318,105 300,92 282,105 288,84 270,72 292,72" fill="#f5d982"/>
+  <!-- Baubles -->
+  <circle cx="275" cy="180" r="10" fill="#c0394b"/>
+  <circle cx="332" cy="195" r="9" fill="#f5d982"/>
+  <circle cx="248" cy="258" r="11" fill="#e5c158"/>
+  <circle cx="348" cy="252" r="11" fill="#c0394b"/>
+  <circle cx="298" cy="235" r="9" fill="#faf3e6"/>
+  <!-- Bokeh & Snow -->
+  <circle cx="110" cy="140" r="24" fill="#f5d982" opacity="0.2"/>
+  <circle cx="490" cy="160" r="28" fill="#c0394b" opacity="0.22"/>
+  <circle cx="170" cy="95" r="3" fill="#faf3e6" opacity="0.75"/>
+  <circle cx="430" cy="105" r="3" fill="#f5d982" opacity="0.8"/>
+  <text x="300" y="408" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Kỷ niệm 04 • Mùa Giáng sinh bên em</text>
+</svg>

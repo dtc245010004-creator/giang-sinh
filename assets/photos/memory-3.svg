@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191024"/>
+      <stop offset="55%" stop-color="#45192b"/>
+      <stop offset="100%" stop-color="#6e2438"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg3)"/>
+  <circle cx="300" cy="200" r="180" fill="url(#glow3)"/>
+  <!-- Bokeh -->
+  <circle cx="105" cy="100" r="22" fill="#f5d982" opacity="0.16"/>
+  <circle cx="495" cy="110" r="28" fill="#e5c158" opacity="0.15"/>
+  <circle cx="485" cy="285" r="18" fill="#faf3e6" opacity="0.13"/>
+  <!-- Crossed candy canes forming a heart-like frame -->
+  <path d="M235 315 L265 165 C270 138 232 132 222 158" fill="none" stroke="#faf3e6" stroke-width="20" stroke-linecap="round"/>
+  <path d="M235 315 L265 165 C270 138 232 132 222 158" fill="none" stroke="#c0394b" stroke-width="20" stroke-dasharray="18 18" stroke-linecap="round"/>
+  <path d="M365 315 L335 165 C330 138 368 132 378 158" fill="none" stroke="#faf3e6" stroke-width="20" stroke-linecap="round"/>
+  <path d="M365 315 L335 165 C330 138 368 132 378 158" fill="none" stroke="#c0394b" stroke-width="20" stroke-dasharray="18 18" stroke-linecap="round"/>
+  <!-- Golden ribbon bow -->
+  <circle cx="300" cy="240" r="12" fill="#f5d982"/>
+  <path d="M288 238 Q258 216 266 248 Q278 252 290 244 Z" fill="#e5c158"/>
+  <path d="M312 238 Q342 216 334 248 Q322 252 310 244 Z" fill="#e5c158"/>
+  <!-- Floating heart -->
+  <path d="M300 148 c-12-16 -28-5 -16 11 c7 9 16 16 16 16 s9-7 16-16 c12-16 -4-27 -16-11z" fill="#f5d982"/>
+  <!-- Stars -->
+  <circle cx="170" cy="145" r="3" fill="#faf3e6" opacity="0.8"/>
+  <circle cx="430" cy="145" r="3" fill="#f5d982" opacity="0.85"/>
+  <circle cx="300" cy="82" r="3.5" fill="#f5d982" opacity="0.9"/>
+  <text x="300" y="408" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Điều nhỏ bé #3 • Nụ cười ngọt ngào</text>
+</svg>

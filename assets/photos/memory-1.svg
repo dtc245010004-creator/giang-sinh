@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130d1e"/>
+      <stop offset="55%" stop-color="#351526"/>
+      <stop offset="100%" stop-color="#5c1f30"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#faf3e6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg1)"/>
+  <circle cx="300" cy="175" r="200" fill="url(#screenGlow)"/>
+  <!-- Bokeh circles -->
+  <circle cx="85" cy="85" r="22" fill="#f5d982" opacity="0.16"/>
+  <circle cx="515" cy="95" r="28" fill="#e5c158" opacity="0.14"/>
+  <circle cx="520" cy="255" r="16" fill="#faf3e6" opacity="0.12"/>
+  <circle cx="95" cy="260" r="18" fill="#e5c158" opacity="0.12"/>
+  <!-- Cinema screen -->
+  <rect x="135" y="68" width="330" height="170" rx="12" fill="#23121c" stroke="#e5c158" stroke-width="3" opacity="0.95"/>
+  <rect x="148" y="81" width="304" height="144" rx="6" fill="#181b2e"/>
+  <!-- Projector light cone -->
+  <polygon points="155,225 445,225 525,355 75,355" fill="url(#beam)"/>
+  <!-- Pixel heart on cinema screen -->
+  <g fill="#c0394b">
+    <rect x="272" y="122" width="12" height="12"/>
+    <rect x="284" y="122" width="12" height="12"/>
+    <rect x="308" y="122" width="12" height="12"/>
+    <rect x="320" y="122" width="12" height="12"/>
+    <rect x="260" y="134" width="36" height="12"/>
+    <rect x="308" y="134" width="36" height="12"/>
+    <rect x="260" y="146" width="84" height="12"/>
+    <rect x="272" y="158" width="60" height="12"/>
+    <rect x="284" y="170" width="36" height="12"/>
+    <rect x="296" y="182" width="12" height="12"/>
+  </g>
+  <text x="300" y="212" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="4" fill="#f5d982" opacity="0.92">PIXEL CINEMA</text>
+  <!-- Two cinema seats & couple silhouettes -->
+  <rect x="180" y="285" width="76" height="72" rx="14" fill="#7c1d2e"/>
+  <rect x="344" y="285" width="76" height="72" rx="14" fill="#7c1d2e"/>
+  <!-- Couple heads -->
+  <circle cx="218" cy="276" r="18" fill="#1c1524"/>
+  <circle cx="382" cy="280" r="17" fill="#1c1524"/>
+  <!-- Popcorn bucket in between -->
+  <polygon points="274,302 326,302 318,358 282,358" fill="#faf3e6"/>
+  <rect x="288" y="302" width="10" height="56" fill="#c0394b" opacity="0.88"/>
+  <rect x="306" y="302" width="10" height="56" fill="#c0394b" opacity="0.88"/>
+  <circle cx="286" cy="296" r="9" fill="#f5d982"/>
+  <circle cx="300" cy="291" r="10" fill="#faf3e6"/>
+  <circle cx="314" cy="296" r="9" fill="#f5d982"/>
+  <!-- Movie tickets accent -->
+  <rect x="148" y="330" width="44" height="22" rx="4" transform="rotate(-12 170 341)" fill="#e5c158" opacity="0.9"/>
+  <!-- Stars -->
+  <circle cx="195" cy="108" r="2.5" fill="#faf3e6" opacity="0.8"/>
+  <circle cx="408" cy="112" r="2.5" fill="#f5d982" opacity="0.85"/>
+  <circle cx="300" cy="48" r="3" fill="#f5d982" opacity="0.9"/>
+  <text x="300" y="418" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Kỷ niệm 01 • Rạp chiếu phim Pixel</text>
+</svg>

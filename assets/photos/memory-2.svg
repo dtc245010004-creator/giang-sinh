@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#110b1c"/>
+      <stop offset="55%" stop-color="#2e1324"/>
+      <stop offset="100%" stop-color="#4d192b"/>
+    </linearGradient>
+    <radialGradient id="handGlow" cx="50%" cy="56%" r="38%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenSoft" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg2)"/>
+  <!-- Subtle cinema screen glow from above -->
+  <rect x="175" y="34" width="250" height="72" rx="8" fill="#181b2e" stroke="#e5c158" stroke-width="2" opacity="0.75"/>
+  <text x="300" y="75" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3.5" fill="#f5d982" opacity="0.85">PIXEL CINEMA</text>
+  <polygon points="190,106 410,106 490,260 110,260" fill="url(#screenSoft)"/>
+  <!-- Warm spotlight around holding hands -->
+  <circle cx="300" cy="255" r="155" fill="url(#handGlow)"/>
+  <!-- Two cinema seat armrests -->
+  <rect x="120" y="290" width="110" height="70" rx="18" fill="#6b1a2b" opacity="0.85"/>
+  <rect x="370" y="290" width="110" height="70" rx="18" fill="#6b1a2b" opacity="0.85"/>
+  <!-- Left & right arms reaching to hold hands -->
+  <path d="M130 330 Q205 292 268 274" fill="none" stroke="#241a2b" stroke-width="26" stroke-linecap="round"/>
+  <path d="M470 330 Q395 292 332 274" fill="none" stroke="#241a2b" stroke-width="26" stroke-linecap="round"/>
+  <!-- Warm sleeves -->
+  <path d="M130 330 Q188 300 232 286" fill="none" stroke="#9b2335" stroke-width="28" stroke-linecap="round"/>
+  <path d="M470 330 Q412 300 368 286" fill="none" stroke="#e5c158" stroke-width="28" stroke-linecap="round"/>
+  <!-- Intertwined hands silhouette -->
+  <ellipse cx="288" cy="268" rx="30" ry="20" transform="rotate(-12 288 268)" fill="#f3c6a5"/>
+  <ellipse cx="312" cy="268" rx="30" ry="20" transform="rotate(12 312 268)" fill="#f7d3b7"/>
+  <rect x="282" y="254" width="36" height="24" rx="12" fill="#f3c6a5"/>
+  <!-- Floating heart above hands -->
+  <path d="M300 180 c-12-16 -30-5 -18 12 c7 10 18 18 18 18 s11-8 18-18 c12-17 -6-28 -18-12z" fill="#c0394b"/>
+  <!-- Sparkles -->
+  <circle cx="235" cy="195" r="2.8" fill="#f5d982" opacity="0.85"/>
+  <circle cx="368" cy="190" r="2.8" fill="#faf3e6" opacity="0.85"/>
+  <circle cx="300" cy="142" r="3" fill="#f5d982" opacity="0.9"/>
+  <text x="300" y="418" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Kỷ niệm 02 • Cái nắm tay ở rạp Pixel</text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b182e"/>
+      <stop offset="52%" stop-color="#1a344d"/>
+      <stop offset="100%" stop-color="#213c38"/>
+    </linearGradient>
+    <radialGradient id="sunTamDao" cx="50%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#f5d982" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#f5d982" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg5)"/>
+  <circle cx="300" cy="170" r="165" fill="url(#sunTamDao)"/>
+  <!-- Mountain layers of Tam Dao -->
+  <path d="M0 285 L120 175 L235 265 L355 150 L485 255 L600 185 L600 450 L0 450 Z" fill="#132b38"/>
+  <path d="M0 320 L160 220 L295 305 L430 205 L600 295 L600 450 L0 450 Z" fill="#0f322a"/>
+  <!-- Soft Tam Dao mist / clouds -->
+  <ellipse cx="145" cy="255" rx="115" ry="18" fill="#faf3e6" opacity="0.16"/>
+  <ellipse cx="455" cy="238" rx="125" ry="20" fill="#faf3e6" opacity="0.14"/>
+  <ellipse cx="305" cy="288" rx="170" ry="22" fill="#e8dfd0" opacity="0.18"/>
+  <!-- Tam Dao stone church / tower silhouette on hill -->
+  <g fill="#1c2733" opacity="0.92">
+    <rect x="408" y="182" width="24" height="42" rx="2"/>
+    <polygon points="404,182 420,158 436,182"/>
+    <rect x="418" y="148" width="4" height="12"/>
+    <rect x="414" y="152" width="12" height="3"/>
+    <rect x="416" y="196" width="8" height="14" rx="4" fill="#f5d982" opacity="0.75"/>
+  </g>
+  <!-- Pine trees -->
+  <polygon points="65,335 98,240 131,335" fill="#144534"/>
+  <polygon points="105,335 135,255 165,335" fill="#1a5742"/>
+  <polygon points="465,335 500,242 535,335" fill="#144534"/>
+  <polygon points="508,335 538,258 568,335" fill="#1a5742"/>
+  <!-- Winding mountain pass road -->
+  <path d="M0 335 L600 335 L600 450 L0 450 Z" fill="#112420"/>
+  <path d="M275 335 Q245 385 190 450 L410 450 Q335 385 325 335 Z" fill="#2b3d3a"/>
+  <path d="M300 342 Q285 395 298 445" fill="none" stroke="#f5d982" stroke-width="3" stroke-dasharray="10 10" opacity="0.7"/>
+  <!-- Heart above the misty peaks -->
+  <path d="M300 130 c-13-17 -32-5 -19 13 c7 10 19 19 19 19 s12-9 19-19 c13-18 -6-30 -19-13z" fill="#c0394b"/>
+  <!-- Stars -->
+  <circle cx="140" cy="95" r="2.5" fill="#faf3e6" opacity="0.8"/>
+  <circle cx="465" cy="90" r="3" fill="#f5d982" opacity="0.85"/>
+  <text x="300" y="418" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#f2e6d0" opacity="0.88">Kỷ niệm 03 • Chuyến đi Tam Đảo</text>
+</svg>

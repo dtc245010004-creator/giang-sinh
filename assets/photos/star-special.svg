@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="starBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#4e2330"/>
+      <stop offset="55%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#07101f"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#starBg)"/>
+  <circle cx="300" cy="185" r="120" fill="#f5d982" opacity="0.16"/>
+  <circle cx="300" cy="185" r="78" fill="#f5d982" opacity="0.24"/>
+  <!-- Big golden star -->
+  <polygon points="300,82 326,152 400,152 340,194 362,265 300,222 238,265 260,194 200,152 274,152" fill="#f5d982" stroke="#faf3e6" stroke-width="3"/>
+  <!-- Inner heart -->
+  <path d="M300 172 c-10-13 -24-4 -14 10 c6 8 14 14 14 14 s8-6 14-14 c10-14 -4-23 -14-10z" fill="#9b2335"/>
+  <!-- Twinkles -->
+  <circle cx="130" cy="110" r="3" fill="#faf3e6"/><circle cx="470" cy="115" r="3.5" fill="#f5d982"/>
+  <circle cx="160" cy="300" r="2.5" fill="#f5d982"/><circle cx="450" cy="295" r="3" fill="#faf3e6"/>
+  <text x="300" y="388" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#f5d982">Điều ước dưới ngôi sao Giáng sinh</text>
+</svg>
