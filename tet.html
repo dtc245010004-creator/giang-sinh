@@ -1,0 +1,61 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Xuân 2027</title><body style="color:#ffe1bb;background:#120918;text-align:center"><p id="status">Đang mở thiệp…</p><script>
+(async()=>{
+try{
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const secret=location.hash.slice(1).replaceAll('-','+').replaceAll('_','/');
+if(secret.length!==43)throw Error();
+const key=await crypto.subtle.importKey('raw',bytes(secret+'='),'AES-GCM',false,['decrypt']);
+const res=await fetch('./x27.html',{referrerPolicy:'no-referrer'});
+if(!res.ok)throw Error();
+const payload=bytes((await res.text()).match(/decode\('([a-zA-Z0-9+/=]{1000,})'\)/)[1]);
+let s=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:payload.slice(0,12)},key,payload.slice(12)));
+function replace(a,b){const out=s.replace(a,()=>b);if(out===s)throw Error();s=out}
+replace('const beat=60/126','const beat=60/138');
+replace('if(ac.state!==\'running\'||mute)return;', "if(ac.state!=='running'||mute||!ready||paused||document.hidden)return;");
+replace("if(paused||$('panel').open)return;", "if(paused||document.hidden||$('panel').open)return;");
+replace('time+=dt;let s=', 'time+=stage>=0&&stage<3?Math.max(0,now-stamp)/1000:dt;stamp=now;if(stage===3&&!ready&&!mute&&time>3.6)release();let s=');
+replace('s.dur<2?.29:1.1','s.dur<2?.11:stage===3?.24:1.1');
+replace('}typeset()', '}typeset();stamp=performance.now();announce()');
+replace('paused=!paused;', 'paused=!paused;hold();');
+replace(/function indicator\(\).*?\n/, `
+let stamp=0,ready=false,serial=0,active=null;
+const talk=window.speechSynthesis;
+talk?.getVoices();
+function indicator(){ $('sound').textContent=mute?'♫ Bật nhạc':'♫ Tắt nhạc' }
+function hold(){
+ stamp=performance.now();
+ if(paused||document.hidden||mute){talk?.pause();ac?.suspend()}
+ else {talk?.resume();ac?.resume()}
+}
+document.addEventListener('visibilitychange',hold);
+function release(){
+ if(ready||mute||stage<3)return;
+ ready=true;tick=0;when=(ac?.currentTime||0)+.025;
+ if(!paused&&!document.hidden)music();
+}
+function announce(){
+ if(stage>3&&ready)return;
+ serial++;const id=serial;
+ talk?.cancel();active=null;
+ if(stage<4){ready=false;tick=0;when=0;if(ac)master.gain.value=0}
+ if(stage<0||mute)return;
+ music();master.gain.value=.57;
+ if(stage>3){release();return}
+ if(!talk){if(stage===3)setTimeout(()=>{if(serial===id)release()},1500);return}
+ talk.resume();
+ const v=talk.getVoices().filter(x=>/^vi/i.test(x.lang));
+ const u=active=new SpeechSynthesisUtterance(['Ba!','Hai!','Một!','Chúc mừng năm mới!'][stage]);
+ const man=v.find(x=>/nam.?minh|minh.?hoang|trung|\\bmale\\b|giọng nam/i.test(x.name));
+ if(man||v.length)u.voice=man||v[0];
+ u.lang='vi-VN';u.rate=stage===3?1.01:1.08;u.pitch=man?1.04:.93;
+ u.onend=()=>{if(id===serial&&stage===3)release()};
+ u.onerror=()=>{if(stage===3)setTimeout(()=>{if(id===serial)release()},1250)};
+ talk.speak(u)
+}
+`);
+replace(/\$\('sound'\).onclick=.*?\n/,`$('sound').onclick=()=>{mute=!mute;if(mute){serial++;talk?.cancel();ac?.suspend()}else if(stage>=0){if(stage<=3){time=0;announce()}else if(ready)music();else release();hold()}indicator()};\n`);
+replace(/function unlock\(e\)[\s\S]*?\nmusic\(\);/,'indicator();');
+document.open();document.write(s);document.close()
+}catch(e){document.getElementById('status').textContent='Chưa mở được thiệp. Kiểm tra mạng rồi quét lại mã QR nhé.'}
+})();
+</script></body></html>
